@@ -7,4 +7,4 @@ Welcome! Here is a collection of the math documents compiled using Overleaf and 
 - [Math 38 LE2](./Math_38_LE2/Math_38_LE2.pdf)
 - [Telescoping Series](./Telescoping_Series/Telescoping_Series.pdf)
 - [MATH_101_PREFI_MOCK_EXAM](./MATH_101_PREFI_MOCK_EXAM/MATH_101_PREFI_MOCK_EXAM.pdf)
-- [PHYS 51 LE 4](./PHYS 51 LE 4/PHYSICS_51___Module_8_LE.pdf)
+- [PHYS 51 LE 4](./PHYS 51 LE 4/PHYSICS 51 MOCK LE 4.pdf)
