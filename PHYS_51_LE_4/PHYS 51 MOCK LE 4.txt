@@ -1,0 +1,246 @@
+\documentclass[12pt]{article}
+
+\setlength{\headheight}{15pt}
+\usepackage{graphicx}			
+\usepackage{amsmath}			
+\usepackage[margin=1in, headheight=7pt, headsep=12pt]{geometry}
+\usepackage{fancyhdr}			
+\usepackage{enumerate}          
+\usepackage[shortlabels]{enumitem}
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+\pagestyle{fancy}
+\fancyhead[l]{\textbf{MOCK LE 4}}
+\fancyhead[c]{\textbf{PHYSICS 51}}
+\fancyhead[r]{\textbf{1st Semester AY 2026-2027}}
+\fancyfoot[c]{\thepage}
+\renewcommand{\headrulewidth}{0.1pt} 
+\setlength{\headheight}{10pt}
+
+\begin{document}
+
+\noindent \textbf{PART I: MULTIPLE CHOICE QUESTIONS (10 Items — 2 Points Each)}
+\vspace{0.5em}
+
+\noindent \textit{Select the best answer for each question.}
+    \begin{enumerate}[1.]
+        \item{A proton enters a region of uniform magnetic field $\vec{B}$ with velocity $\vec{v}$ at an angle $\theta$ with respect to $\vec{B}$. Which of the following statements is true?}
+            \begin{enumerate}[A.]
+                \item{A uniform magnetic field does non-zero work on the proton whenever $\theta \neq 0^\circ$ or $180^\circ$.}
+                \item{If $\theta = 90^\circ$, the proton moves in a circular path with constant speed and angular frequency $\omega = \frac{\vert{}q\vert{}B}{m}$.}
+                \item{The magnetic force on the proton always points in the same direction as $\vec{B}$.}
+                \item{If $\theta = 0^\circ$, the magnetic force on the proton is at its maximum magnitude.}
+                \item{If the proton has both parallel and perpendicular velocity components relative to $\vec{B}$, it moves in a straight line at constant speed.}
+            \end{enumerate}
+            
+        \item{A particle with charge $q = -2.0\ \mu\text{C}$ moves with velocity $\vec{v} = (3.0 \times 10^4\ \hat{\imath})\text{ m/s}$ through a uniform magnetic field $\vec{B} = (0.50\ \hat{\jmath})\text{ T}$. What is the magnetic force $\vec{F}$ on the particle?}
+            \begin{enumerate}[A.]
+                \item{$+3.0 \times 10^{-2}\ \hat{k}\text{ N}$}
+                \item{$-3.0 \times 10^{-2}\ \hat{k}\text{ N}$}
+                \item{$+3.0 \times 10^{-2}\ \hat{\imath}\text{ N}$}
+                \item{$-3.0 \times 10^{-2}\ \hat{\jmath}\text{ N}$}
+                \item{0 \text{N}}
+            \end{enumerate}
+            
+        \item{According to Gauss's Law for Magnetism ($\oint \vec{B} \cdot d\vec{A} = 0$), what must be true for any closed surface in space?}
+            \begin{enumerate}[A.]
+                \item{The magnetic field $\vec{B}$ must be zero at every point on the closed surface.}
+                \item{No magnetic field lines can pass through the closed surface.}
+                \item{Any magnetic field line that enters the closed surface must also emerge from it, reflecting the absence of isolated magnetic monopoles.}
+                \item{The total current enclosed by the closed surface must be zero.}
+                \item{The magnetic flux through the closed surface is proportional to the net charge inside.}
+            \end{enumerate}
+            
+        \item{Two long, straight, parallel wires carry steady currents $I_1$ and $I_2$. If $I_1$ and $I_2$ flow in opposite directions, what is the magnetic interaction between the two wires?}
+            \begin{enumerate}[A.]
+                \item{They attract each other with force per unit length $\frac{\mu_0 I_1 I_2}{2\pi r}$.}
+                \item{They repel each other with force per unit length $\frac{\mu_0 I_1 I_2}{2\pi r}$.}
+                \item{They exert zero force on each other because the currents cancel.}
+                \item{They experience a net torque that aligns them perpendicular to each other.}
+                \item{The force between them is proportional to $1/r^2$.}
+            \end{enumerate}
+            
+        \item{Consider a circular Amperian loop of radius $r$ centered on a long straight wire carrying current $I$ out of the page. If you evaluate $\oint \vec{B} \cdot d\vec{l}$ by integrating clockwise around the loop, what is the result?}
+            \begin{enumerate}[A.]
+                \item{$+\mu_0 I$}
+                \item{$-\mu_0 I$}
+                \item{$0$}
+                \item{$+\frac{\mu_0 I}{2\pi r}$}
+                \item{$-\frac{\mu_0 I}{2\pi r}$}
+            \end{enumerate}
+            
+        \item{A rectangular current loop with magnetic dipole moment $\vec{\mu}$ is placed in a uniform magnetic field $\vec{B}$. Under which orientation is the magnitude of the magnetic torque $\tau = \mu B \sin\varphi$ a maximum?}
+            \begin{enumerate}[A.]
+                \item{ $\vec{\mu}$ is parallel to $\vec{B}$ ($\varphi = 0^\circ$)}
+                \item{$\vec{\mu}$ is anti-parallel to $\vec{B}$ ($\varphi = 180^\circ$)}
+                \item{ $\vec{\mu}$ is perpendicular to $\vec{B}$ ($\varphi = 90^\circ$)}
+                \item{The plane of the loop is perpendicular to $\vec{B}$ ($\varphi = 0^\circ$)}
+                \item{The magnetic field is parallel to the axis of rotation.}
+            \end{enumerate}
+            
+        \item{In a Hall effect experiment on a conducting strip carrying current $J_x$ along the $+x$-axis in a magnetic field $B_y$ along the $+y$-axis, the charge carriers are pushed toward the upper edge ($+z$, point $b$). Which statement is correct?}
+            \begin{enumerate}[A.]
+                \item{The charge carriers must be negatively charged (electrons).}
+                \item{The charge carriers must be positively charged, and point $b$ becomes at a higher potential than the lower edge (point $a$).}
+                \item{No transverse electric field develops across the strip.}
+                \item{The Hall voltage is independent of the magnetic field strength $B_y$.}
+                \item{Both positive and negative carriers move in opposite vertical directions, creating zero net potential difference.}
+            \end{enumerate}
+
+        \item{A uniform magnetic field $\vec{B}$ points into the page through a circular wire loop. If the magnitude of $\vec{B}$ is decreasing with time, what is the direction of the induced current in the loop according to Lenz's Law?}
+            \begin{enumerate}[A.]
+                \item{Clockwise, producing an induced magnetic field into the page to oppose the decrease in flux.}
+                \item{Counterclockwise, producing an induced magnetic field into the page to oppose the decrease in flux.}
+                \item{Clockwise, producing an induced magnetic field out of the page.}
+                \item{Counterclockwise, producing an induced magnetic field out of the page.}
+                \item{Zero induced current, because a decreasing field does not change the flux.}
+            \end{enumerate}
+
+        \item{A coil with $N$ turns is rotated at a constant angular speed $\omega$ in a uniform magnetic field. If the angular speed of rotation is tripled ($\omega_{\text{new}} = 3\omega$), how does the maximum induced emf $\mathcal{E}_{\max}$ change?}
+            \begin{enumerate}[A.]
+                \item{It remains unchanged.}
+                \item{It increases by a factor of $3$.}
+                \item{It increases by a factor of $9$.}
+                \item{It decreases by a factor of $3$.}
+                \item{It increases by a factor of $\sqrt{3}$.}
+            \end{enumerate}
+
+        \item{An inductor has self-inductance $L$. When the current $i$ through the inductor is constant ($di/dt = 0$), what is the magnitude of the self-induced emf $\mathcal{E}_L$ across the inductor?}
+            \begin{enumerate}[A.]
+                \item{$Li$}
+                \item{$\frac{N \Phi_B}{i}$}
+                \item{$0 \text{ N}$}
+                \item{Infinite, because flux is constant.}
+                \item{$\mu_0 N^2 A / l$}
+            \end{enumerate}
+
+        \item{An electron ($m_e = 9.11 \times 10^{-31}\text{ kg}$, $\vert{}e\vert{} = 1.60 \times 10^{-19}\text{ C}$) moves at a speed of $2.00 \times 10^6\text{ m/s}$ perpendicular to a uniform magnetic field of magnitude $0.0400\text{ T}$. What is the radius of its circular path?}
+            \begin{enumerate}[A.]
+                \item{$2.85 \times 10^{-4}\text{ m}$}
+                \item{$5.69 \times 10^{-4}\text{ m}$}
+                \item{$1.14 \times 10^{-3}\text{ m}$}
+                \item{$1.76 \times 10^{9}\text{ m}$}
+                \item{$3.51 \times 10^{9}\text{ m}$}
+            \end{enumerate}
+            
+        \item{A straight horizontal wire of length $0.400\text{ m}$ carries a current of $15.0\text{ A}$ from west to east in a uniform magnetic field of magnitude $0.800\text{ T}$ directed vertically downward. What is the magnitude of the magnetic force on the wire?}
+            \begin{enumerate}[A.]
+                \item{$0 \text{ N}$}
+                \item{$2.40 \text{ N}$}
+                \item{$4.80 \text{ N}$}
+                \item{$6.00 \text{ N}$}
+                \item{$12.00 \text{ N}$}
+            \end{enumerate}
+
+        \item{A long, straight wire carries a steady current of $25.0\text{ A}$. What is the magnitude of the magnetic field at a perpendicular distance of $10.0\text{ cm}$ from the wire?}
+            \begin{enumerate}[A.]
+                \item{$2.50 \times 10^{-5}\text{ T}$}
+                \item{$5.00 \times 10^{-5}\text{ T}$}
+                \item{$1.00 \times 10^{-4}\text{ T}$}
+                \item{$5.00 \times 10^{-4}\text{ T}$}
+                \item{$1.00 \times 10^{-3}\text{ T}$}
+            \end{enumerate}
+
+        \item{Two long, straight, parallel wires are separated by a distance of $0.200\text{ m}$ and carry currents of $8.00\text{ A}$ and $12.0\text{ A}$ in the same direction. What is the magnitude of the magnetic force per unit length ($F/L$) on each wire?}
+            \begin{enumerate}[A.]
+                \item{$4.80 \times 10^{-5}\text{ N/m}$}
+                \item{$9.60 \times 10^{-5}\text{ N/m}$}
+                \item{$1.92 \times 10^{-4}\text{ N/m}$}
+                \item{$4.80 \times 10^{-4}\text{ N/m}$}
+                \item{$9.60 \times 10^{-4}\text{ N/m}$}
+            \end{enumerate}
+
+        \item{A solid cylindrical conductor of radius $R = 5.00\text{ cm}$ carries a uniformly distributed current of $40.0\text{ A}$. What is the magnitude of the magnetic field at a radial distance $r = 2.00\text{ cm}$ from the center axis of the wire?}
+            \begin{enumerate}[A.]
+                \item{$6.40 \times 10^{-5}\text{ T}$}
+                \item{$1.60 \times 10^{-4}\text{ T}$}
+                \item{$4.00 \times 10^{-4}\text{ T}$}
+                \item{$8.00 \times 10^{-4}\text{ T}$}
+                \item{$1.60 \times 10^{-3}\text{ T}$}
+            \end{enumerate}
+
+        \item{A flat circular loop of area $0.0500\text{ m}^2$ is placed in a uniform magnetic field of magnitude $0.600\text{ T}$. If the normal to the loop makes an angle of $60.0^\circ$ with the magnetic field vector $\vec{B}$, what is the magnetic flux $\Phi_B$ through the loop?}
+            \begin{enumerate}[A.]
+                \item{$0.0150\text{ Wb}$}
+                \item{$0.0260\text{ Wb}$}
+                \item{$0.0300\text{ Wb}$}
+                \item{ $0.0520\text{ Wb}$}
+                \item{$0.0600\text{ Wb}$}
+            \end{enumerate}
+
+        \item{A coil with $200\text{ turns}$ has a cross-sectional area of $0.0200\text{ m}^2$ perpendicular to a uniform magnetic field. If the magnetic field changes uniformly from $0.100\text{ T}$ to $0.500\text{ T}$ in $0.0800\text{ s}$, what is the magnitude of the average induced emf in the coil?}
+            \begin{enumerate}[A.]
+                \item{$2.50\text{ V}$}
+                \item{$10.00\text{ V}$}
+                \item{$20.00\text{ V}$}
+                \item{$40.00\text{ V}$}
+                \item{$100.00\text{ V}$}
+            \end{enumerate}
+
+        \item{A rectangular loop of dimensions $10.0\text{ cm}$ by $20.0\text{ cm}$ carries a current of $2.50\text{ A}$ in a uniform magnetic field of $0.400\text{ T}$. What is the maximum torque that can act on the loop?}
+            \begin{enumerate}[A.]
+                \item{$0.0200\text{ N}\cdot\text{m}$}
+                \item{$0.0800\text{ N}\cdot\text{m}$}
+                \item{$0.200\text{ N}\cdot\text{m}$}
+                \item{$2.00\text{ N}\cdot\text{m}$}
+                \item{$8.00\text{ N}\cdot\text{m}$}
+            \end{enumerate}
+            
+        \item{A solenoid of length $0.500\text{ m}$ and cross-sectional area $4.00 \times 10^{-3}\text{ m}^2$ has $500\text{ turns}$. What is its self-inductance $L$?}
+            \begin{enumerate}[A.]
+                \item{$1.01 \times 10^{-3}\text{ H}$}
+                \item{$2.51 \times 10^{-3}\text{ H}$}
+                \item{$5.03 \times 10^{-3}\text{ H}$}
+                \item{$1.26 \times 10^{-3}\text{ H}$}
+                \item{$2.51 \times 10^{-3}\text{ H}$}
+            \end{enumerate}
+
+        \item{The current through a $0.300\text{ H}$ inductor changes uniformly from $2.00\text{ A}$ to $8.00\text{ A}$ in $0.150\text{ s}$. What is the magnitude of the self-induced emf across the inductor?}
+            \begin{enumerate}[A.]
+                \item{$0.400\text{ V}$}
+                \item{$1.20\text{ V}$}
+                \item{$4.00\text{ V}$}
+                \item{$12.0\text{ V}$}
+                \item{$30.0\text{ V}$}
+            \end{enumerate}
+        
+    \end{enumerate}
+    
+\begin{center}
+  \text{--- END OF PART I ---}
+\end{center}
+
+\newpage
+
+\noindent \textbf{PART II: PROBLEM-SOLVING AND FORMAL PROOFS (11 Items — 5 Points Each)}
+
+\noindent \textit{Show all steps clearly, including formulas, substitutions, units, and directions when applicable.}
+\begin{enumerate}[1.]
+    \item{Two long, straight, parallel wires are separated by a distance of $2d = 20.0\text{ cm}$ (so $d = 10.0\text{ cm}$). Wire 1 (on the left) carries a current $I_1 = 6.00\text{ A}$ out of the page, and Wire 2 (on the right) carries a current $I_2 = 6.00\text{ A}$ into the page.}
+        \begin{enumerate}[(a)]
+            \item{Find the magnitude and direction of the net magnetic field at point $P_2$, located midway between the two wires ($d = 10.0\text{ cm}$ from each wire).}
+            \item{Find the magnitude and direction of the net magnetic field at point $P_3$, located along the line connecting the wires at a distance $d = 10.0\text{ cm}$ to the right of Wire 2.}
+        \end{enumerate}
+        
+    \item{A long solenoid has $1500\text{ turns}$ over a length of $0.750\text{ m}$ and carries a current of $3.20\text{ A}$. Calculate the magnitude of the magnetic field inside the central region of the solenoid.}
+
+    \item{A toroidal solenoid has $400\text{ turns}$ of wire and carries a current of $2.50\text{ A}$. Find the magnitude of the magnetic field at a point inside the windings located at a radial distance $r = 12.0\text{ cm}$ from the center of the toroid.}
+
+    \item{A $120\text{ g}$ object carrying a net charge of $-5.00 \times 10^{-6}\text{ C}$ is dropped from rest down a vertical shaft of height $h = 80.0\text{ m}$. Neglecting air resistance, find the speed of the object just as it reaches the bottom of the shaft.}
+
+    \item{At the bottom of the shaft, the object (moving vertically downward) suddenly enters a uniform horizontal magnetic field of magnitude $0.400\text{ T}$ directed from north to south. Find the magnitude and direction of the magnetic force acting on the object just as it enters the field.}
+
+    \item{A single circular loop of wire with radius $r = 8.00\text{ cm}$ and resistance $R = 0.250\ \Omega$ lies in a horizontal plane inside a spatially uniform vertical magnetic field pointing upward ($+z$-direction).}
+        \begin{enumerate}[(a.)]
+            \item{Suppose the magnetic field is initially $2.40\text{ T}$ upward and decreases uniformly to zero in a time interval $\Delta t = 4.00\text{ ms}$. Calculate the magnitude of the average induced emf in the loop.}
+            \item{Viewed from above, is the induced current clockwise or counterclockwise?}
+            \item{Calculate the induced current $I$ and the rate at which electrical energy is dissipated (power $P$) in the resistance of the loop during this interval.}
+        \end{enumerate}   
+\end{enumerate}
+
+\begin{center}
+  \text{--- END OF PART II ---}
+\end{center}
+
+\end{document}
