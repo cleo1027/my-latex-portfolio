@@ -5,5 +5,5 @@ Welcome! Here is a collection of the math documents compiled using Overleaf and 
 - [MATH 101 Midterms Mock Exam](./MATH_101_MIDTERMS_MOCK_EXAM/MATH_101_MIDTERMS_MOCK_EXAM.pdf)
 - [Multiple Integrals](./MULTIPLE_INTEGRALS/MULTIPLE_INTEGRALS.pdf)
 - [Math 38 LE2](./Math_38_LE2/Math_38_LE2.pdf)
-- [Telescoping Series](./Telescoping_Series/Telescoping_Series(3).pdf)
+- [Telescoping Series] (./Telescoping_Series/Telescoping_Series (3).pdf)
 - [MATH_101_PREFI_MOCK_EXAM](./MATH_101_PREFI_MOCK_EXAM/MATH_101_PREFI_MOCK_EXAM.pdf)
